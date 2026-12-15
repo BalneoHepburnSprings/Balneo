@@ -33,6 +33,7 @@ document.addEventListener('DOMContentLoaded',()=>{
       link_url:link.href,
       link_text:link.textContent.trim(),
       button_location:placement,
+      page_group: /compendium/i.test(location.pathname) ? 'guest_guide' : 'public',
       page_path:window.location.pathname
     });
   });
