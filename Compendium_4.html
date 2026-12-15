@@ -1,50 +1,12 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta name="robots" content="noindex,follow">
-<meta charset="utf-8"/>
-<meta content="width=device-width,initial-scale=1" name="viewport"/>
-<title>About – Balneo</title>
-<link href="styles.css" rel="stylesheet"/>
-<link href="guest-guide-detail.css" rel="stylesheet"/>
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Open+Sans:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
-<style>
-    /* Reset body margins and padding */
-    body {
-      font-family: sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #fff;
-    }
-    
-    /* Specific About-page tweaks */
-    .about-hero { padding:40px 0; }
-    .split {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      margin-bottom: 80px;
-      position: relative;
-    }
-    .split:nth-child(odd) .split-image { order: 2; }
-    .split-text, .split-image { flex: 1 1 50%; }
-    .split-text { padding: 0 40px; }
-    .split-text h2 { font:600 32px 'Playfair Display'; margin-bottom:20px; color:#7F7E7A; }
-    .split-text p { color:#555; line-height:1.8; margin-bottom:20px; }
-    .split-image img { width:100%; display:block; border-radius:4px; }
-    
-    /* leaf watermark */
-    .watermark {
-      position: absolute;
-      top:10%;
-      left:10%;
-      width:100px;
-      opacity:0.05;
-      pointer-events:none;
-    }
-    .split:nth-child(even) .watermark { left:auto; right:10%; }
-    
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wi-Fi</title>
+  <style>
     .floating-button {
       position: fixed;
       bottom: 20px;
@@ -59,62 +21,20 @@
       font-weight: bold;
     }
 
-    h1 {
+    body {
+      font-family: sans-serif;
+      padding: 40px;
       text-align: center;
-      margin-bottom: 40px;
-      padding: 0 10px; /* Small padding only for text */
     }
-    
     .image-container {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      margin: 0;
-      padding: 20px 0; /* Removed horizontal padding */
+      margin: 30px auto;
+      max-width: 600px;
     }
-    
     .image-container img {
-      width: 60%;
-      max-width: 400px;
+      max-width: 100%;
       height: auto;
       border-radius: 8px;
-      display: block;
-    }
-    
-    .eat-section {
-      display: flex;
-      flex-direction: row;
-      align-items: center;
-      margin-bottom: 40px;
-      flex-wrap: wrap;
-    }
-    .eat-section img {
-      width: 100%;
-      max-width: 300px;
-      height: auto;
-      border-radius: 8px;
-      margin: 10px;
-      flex: 1 1 300px;
-    }
-    .eat-text {
-      flex: 2 1 300px;
-      padding: 10px;
-    }
-    
-    @media (max-width: 768px) {
-      .image-container img {
-        width: 90%;
-        max-width: 100%;
-      }
-      .eat-section {
-        flex-direction: column;
-        text-align: center;
-      }
-    }
-    
-    .button-wrapper {
-      text-align: center;
-      margin-top: 40px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     }
     a.button {
       display: inline-block;
@@ -123,39 +43,16 @@
       color: white;
       text-decoration: none;
       border-radius: 5px;
+      margin-top: 20px;
     }
   </style>
-<!-- Top bar -->
-<div class="top-bar">
-<div class="container">
-<a class="email" href="mailto:bookings@dayget.com.au?subject=Booking%20Inquiry&amp;body=Hello%2C%20I%20would%20like%20to%20book%20Balneo">
-      bookings@dayget.com.au
-    </a>
-<div class="social">
-<a href="https://instagram.com/balneohepburnsprings/" rel="noopener noreferrer" target="_blank">
-<img alt="Instagram" src="images/instagram.png"/>
-</a>
-<a href="https://www.facebook.com/profile.php?id=61572259119775" rel="noopener noreferrer" target="_blank">
-<img alt="Facebook" src="images/facebook.png"/>
-</a>
-</div>
-</div>
-</div>
-<div class="menu-toggle">☰</div><div class="nav-links"><a href="index.html">Home</a><a href="gallery.html">Image Gallery</a><a href="compendium.html">Compendium</a><a href="contact.html">Contact</a></div><header class="site-header">
-<div class="container">
-<a class="logo" href="index.html">
-<img alt="Greystone Logo" class="logo" src="images/logo-white.png"/>
-</a>
-<nav><a href="index.html">Home</a><a href="gallery.html">Image Gallery</a><a href="compendium.html">Compendium</a><a href="contact.html">Contact</a></nav>
-</div>
-</header><script src="js/scripts.js"></script>
-</style></head>
+</head>
 <body>
-   <h1>Wi-Fi</h1>
+  <h1>Wi-Fi</h1>
   <div class="image-container">
     <p>Scan the upper QR code on the Wi-Fi sign inside the villa to join the network. You can also enter the network name and password printed alongside it.</p>
   </div>
   
-<a class="floating-button" href="compendium.html">← Back to Compendium</a>
+<a class="floating-button" href="../compendium.html">← Back to Compendium</a>
 </body>
 </html>
