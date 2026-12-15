@@ -16,3 +16,23 @@
 @media(max-width:390px){.hero{height:calc(100svh - 286px);min-height:345px}.hero h1{font-size:3rem}.hero-intro{font-size:1rem}.quick-facts{min-height:118px}.facts-grid div{padding:.45rem .55rem}}
 .contact-hero{padding:3.2rem 0 2.2rem}.mobile-contact-actions{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.65rem;padding:1rem 0 1.5rem}.mobile-contact-actions a{background:var(--cream);border:1px solid var(--line);padding:.8rem .7rem;text-decoration:none;min-height:78px;display:flex;flex-direction:column;justify-content:center}.mobile-contact-actions strong{font-family:Milchella,Georgia,serif;font-size:1.2rem;line-height:1}.mobile-contact-actions span{font-size:.66rem;margin-top:.3rem}@media(max-width:900px) and (min-width:701px){.mobile-contact-actions{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:700px){.contact-hero{padding:2rem 0 1.3rem}.mobile-contact-actions{grid-template-columns:repeat(2,1fr);gap:.55rem;padding:1rem 0}.mobile-contact-actions a{min-height:58px;padding:.58rem .7rem}.mobile-contact-actions strong{font-size:1.15rem}.mobile-contact-actions span{font-size:.64rem}}
+
+.stay-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  padding: 2rem 5%;
+  background: #f4f1e9;
+  color: #34483f;
+  font-size: .95rem;
+}
+.stay-links a:hover, .stay-links [aria-current] {
+  text-decoration: underline;
+  text-underline-offset: .35em;
+}
+.answers { padding-block: 3rem 5rem; }
+.answers details { border-bottom: 1px solid #bfc9bf; padding: 1.3rem 0; }
+.answers summary { cursor: pointer; font: 1.35rem Georgia, serif; }
+.answers p, .feature-copy p + h2 { margin-top: 1.2rem; }
+.page-hero h1 { text-wrap: balance; }
